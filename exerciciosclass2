@@ -2,3 +2,4 @@ name = str(input("Digite tu nombre Completo : " ))
 age = int(input("Digite tu edad: "))
 occupation = str(input("Digite tu profesion: "))
 print(f"Nombre : {name}, edad :{age}, profesion : {occupation}")
+
