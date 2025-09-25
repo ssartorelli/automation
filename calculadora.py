@@ -12,6 +12,9 @@ def dividir( a , b):
         raise ValueError('error al dividir por cero')
     return a / b
 
+def potencia(a, b):
+    return a ** b
+
 def calculadora_simple( operacion , a, b):
     try:
         a  = int(a)
@@ -25,6 +28,8 @@ def calculadora_simple( operacion , a, b):
             return multiplicar(a,b)
         elif operacion == 'dividir':
             return dividir(a,b)
+        elif operacion == 'potencia':
+            return potencia(a,b)
         else:
             return KeyError(' operacion no valida')
         
